@@ -2,7 +2,7 @@
 
 Site demonstrativo de uma agência fictícia de viagens rodoviárias, feito com HTML, CSS e JavaScript puros. O destaque é um miniônibus 3D, feito com Three.js, que desce pela página acompanhando a rolagem.
 
-🔗 **Demo:** https://sousathali.github.io/tripbus/
+🔗 **Demo:** https://sousathali.github.io/TripBus/
 
 > ⚠️ Projeto de estudo. A agência, os depoimentos, o endereço e o número de WhatsApp são **fictícios**.
 
