@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TripBus | Viagens rodoviárias pelo Brasil</title>
+<meta name="description" content="TripBus: agência de viagens de ônibus com conforto, segurança e liberdade. Site demonstrativo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bus3d" aria-hidden="true"></canvas>
+<header class="hdr" id="top">
+  <a class="logo" href="#inicio" aria-label="TripBus, início">Trip<b>Bus</b></a>
+  <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#inicio">Início</a><a href="#destinos">Destinos</a><a href="#sobre">Sobre nós</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+    <a class="btn" href="#contato">Planeje sua viagem</a>
+  </nav>
+</header>
+<main>
+<section id="inicio" class="hero dark">
+  <div class="wrap reveal">
+    <h1>Seu próximo destino começa aqui!</h1>
+    <p>Descubra novos lugares, viva experiências inesquecíveis e viaje com todo o conforto que você merece.</p>
+    <a class="btn light" href="#destinos">Conheça nossos destinos</a>
+  </div>
+</section>
+<section id="destinos" class="sec">
+  <div class="wrap">
+    <h2 class="reveal">Explore destinos incríveis</h2>
+    <p class="sub reveal">Escolha seu próximo destino e prepare as malas!</p>
+    <div class="car">
+      <button class="arrow prev" aria-label="Destino anterior">‹</button>
+      <div class="track" id="track" tabindex="0" aria-label="Carrossel de destinos"></div>
+      <button class="arrow next" aria-label="Próximo destino">›</button>
+    </div>
+  </div>
+</section>
+<section class="sec tint" id="conforto">
+  <div class="wrap">
+    <h2 class="reveal">Viajar bem faz parte do destino.</h2>
+    <p class="sub reveal">Na TripBus, acreditamos que a viagem começa muito antes de chegar ao destino. Por isso, valorizamos o conforto, a tranquilidade e cada detalhe da sua experiência.</p>
+    <div class="gallery">
+      <figure class="big reveal"><img src="assets/images/double-decker.jpg" alt="Ônibus rodoviário de dois andares" loading="lazy"><figcaption>Double decker moderno</figcaption></figure>
+      <figure class="reveal"><img src="assets/images/poltrona-leito.jpg" alt="Poltronas leito reclináveis" loading="lazy"><figcaption>Poltronas leito e leito-cama reclináveis</figcaption></figure>
+      <figure class="reveal"><img src="assets/images/onibus.jpg" alt="Interior de ônibus executivo com iluminação aconchegante" loading="lazy"><figcaption>Interior executivo, espaço e luz suave</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section id="sobre" class="sec dark">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2>Conectando pessoas e destinos desde 2020.</h2>
+      <p>A TripBus nasceu em 2020 com um propósito: transformar cada viagem em uma experiência especial. Acreditamos que viajar é muito mais do que chegar a um lugar, é conhecer novas culturas, criar memórias e viver histórias que merecem ser compartilhadas.</p>
+      <p>Trabalhamos para proporcionar experiências rodoviárias confortáveis, práticas e acessíveis, conectando nossos passageiros aos destinos mais incríveis do Brasil.</p>
+    </div>
+    <figure class="reveal"><img src="assets/images/estrada.jpg" alt="Ônibus na estrada ao entardecer" loading="lazy"></figure>
+  </div>
+</section>
+<section id="depoimentos" class="sec">
+  <div class="wrap">
+    <h2 class="reveal">Quem viaja com a gente, recomenda!</h2>
+    <p class="sub reveal">Depoimentos fictícios, apenas conteúdo demonstrativo.</p>
+    <div class="grid" id="reviews"></div>
+  </div>
+</section>
+<section id="contato" class="sec tint">
+  <div class="wrap narrow">
+    <h2 class="reveal">Vamos planejar sua próxima viagem?</h2>
+    <form id="form" class="reveal" novalidate>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Destino desejado
+        <select name="destino" required><option value="">Selecione</option></select></label>
+      <label>Mensagem<textarea name="msg" rows="4"></textarea></label>
+      <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      <p id="err" role="alert"></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot dark">
+  <div class="wrap fgrid">
+    <div><a class="logo" href="#inicio">Trip<b>Bus</b></a><p>Agência de viagens rodoviárias. Conforto, segurança e liberdade desde 2020.</p></div>
+    <div><h3>Links rápidos</h3><a href="#destinos">Destinos</a><a href="#sobre">Sobre nós</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a></div>
+    <div><h3>Redes sociais</h3><a href="#" aria-label="Instagram (ilustrativo)">Instagram</a><a href="#" aria-label="Facebook (ilustrativo)">Facebook</a><a href="#" aria-label="YouTube (ilustrativo)">YouTube</a></div>
+    <div><h3>Contato</h3><p>Avenida Paulista, 1000 – Bela Vista, São Paulo – SP, Brasil<br><small>(endereço fictício, projeto demonstrativo)</small></p></div>
+  </div>
+  <p class="copy">© 2026 TripBus. Todos os direitos reservados.</p>
+</footer>
+<a class="wpp" id="wpp" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">WhatsApp</a>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
